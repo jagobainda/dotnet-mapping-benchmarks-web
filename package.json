@@ -18,5 +18,11 @@
     "chart.js": "^4.6.3",
     "lucide-astro": "^0.556.0",
     "tailwindcss": "^4.2.2"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
