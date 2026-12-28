@@ -8,7 +8,7 @@ Live at **[benchmarks.jagoba.dev/dotnet-mappers](https://benchmarks.jagoba.dev/d
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-4-FF6384?logo=chartdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-5FA04E?logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A526-5FA04E?logo=nodedotjs&logoColor=white)
 
 ---
 
@@ -32,7 +32,7 @@ The site also exposes a [`/llms.txt`](https://benchmarks.jagoba.dev/dotnet-mappe
 | Framework | [Astro 7](https://astro.build) (SSR) | Islands architecture, near-zero JS by default, excellent DX |
 | Styling | [Tailwind CSS v4](https://tailwindcss.com) | Utility-first, no runtime overhead, v4 Vite plugin is fast |
 | Charts | [Chart.js 4](https://www.chartjs.org) | Lightweight, good canvas performance, easy to drive from vanilla JS |
-| Runtime | Node.js ≥ 22 (standalone adapter) | Simple deployment, single Node process |
+| Runtime | Node.js ≥ 26 (standalone adapter) | Simple deployment, single Node process |
 | Language | TypeScript | Type safety for benchmark data shapes |
 
 ---
